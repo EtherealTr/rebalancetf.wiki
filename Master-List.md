@@ -43,36 +43,63 @@ https://www.reddit.com/r/TF2WeaponIdeas/comments/lockgf/the_update_that_time_for
 * rMasterBuilder248:
  
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11s568c/crazy_balance_4_general_2nd_anniversary_final/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11sq0m8/cb_4_scout_primaries/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11sq1ey/cb_4_scout_secondaries/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11sq26m/cb_4_scout_melees/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11tu0f2/cb_4_soldier_primaries_melees/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11tu1ba/cb_4_soldier_secondaries/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11uids9/cb_4_pyro_primaries/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11uie1y/cb_4_pyro_secondaries/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11uie6e/cb_4_pyro_melees/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11vg9lw/cb_4_demoman_primaries/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11vg9s6/cb_4_demoman_secondaries/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11vga0i/cb_4_demoman_melees/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11wf9r2/cb_4_heavy_primaries_secondaries_lunchbox/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11wf9x4/cb_4_heavy_melees/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11xjpiu/cb_4_engineer_primaries_secondaries_melees/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11yiy6u/cb_4_medic_primaries_secondaries_melees/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11zqi1d/cb_4_sniper_primaries/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/11zqibp/cb_4_sniper_secondaries_melees/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/120mm9c/cb_4_spy_secondaries_melees_watches_sappers/
+
 https://www.reddit.com/r/TF2WeaponIdeas/comments/121hyuv/cb_4_multiclass_buildings/
  
 * B-Graydient:
  
 https://www.reddit.com/gallery/w8ui9l
+
 https://www.reddit.com/gallery/w9u5rs
-https://www.reddit.com/r/TF2WeaponIdeas/comments/r1i7gt/pyro_classes_reimagined/ (Old -- Pyro isn't updated yet, but I have his draft so let me know if you want an incomplete version)
+
+https://www.reddit.com/r/TF2WeaponIdeas/comments/r1i7gt/pyro_classes_reimagined/ (Old -- Pyro isn't officially updated yet, but I do own the author's incomplete draft, will provide link on request)
+
 https://www.reddit.com/gallery/wxutdp
+
 https://www.reddit.com/gallery/wet9at
+
 https://www.reddit.com/gallery/wfgzqf
+
 https://www.reddit.com/gallery/wcvuzn
+
 https://www.reddit.com/gallery/wn58gq
+
 https://www.reddit.com/gallery/x3s27a
  
 * Zethax:
