@@ -1,8 +1,12 @@
-Current status: Kind of back? Still in the process of updating Echo
+# Current status
+
+Kind of back? Still in the process of updating Echo
 
 Progression is way faster than I thought so far with that said so at least I can prep myself up to start working on the rest
 
-Below is a schedule of what I have in mind – This is all subject to change, and tasks are sorted by priority/urgency
+# Current schedule
+
+**Note: This is all subject to change, and tasks are sorted by priority/urgency**
 
 * Update EchoBoy11’s page
 
